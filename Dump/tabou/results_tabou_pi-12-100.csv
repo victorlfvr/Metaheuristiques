@@ -1,0 +1,11 @@
+# Nombre d'itérations : 1000
+Taille de la liste taboue,Nombre de voisins,Poids,Profit,Temps d'exécution (s)
+5,5,0,878,0.31
+5,10,0,933,0.68
+5,20,0,861,1.23
+10,5,0,857,0.29
+10,10,0,873,0.61
+10,20,0,925,1.38
+20,5,0,878,0.32
+20,10,0,789,0.57
+20,20,0,872,1.6
